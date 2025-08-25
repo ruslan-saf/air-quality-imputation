@@ -707,7 +707,6 @@ of air monitoring stations and the effectiveness of gap-filling strategies.
 ## Methodology
 - **Method**: Pearson Correlation
 - **Significance levels**: * p<0.05, ** p<0.01, *** p<0.001
-- **Number of stations**: {len(correlation_matrix)}
 - **Number of variables**: {len(correlation_matrix.columns)}
 
 ## Analyzed Variables
